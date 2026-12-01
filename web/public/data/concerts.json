@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T22:16:35+09:00",
+  "updated_at": "2026-12-01T14:39:21+09:00",
   "items": [
     {
       "id": "kspo-5136",
@@ -59,7 +59,22 @@
       "expected_capacity": 3000,
       "ticket_url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5172",
       "source": "KSPO&CO 공식 공연일정 API (a20301010100)",
-      "max_simultaneous_venues": 3
+      "max_simultaneous_venues": 4
+    },
+    {
+      "id": "kspo-5188",
+      "title_ko": "최유리 콘서트 2026 : 머무름 ENCORE",
+      "title_en": "최유리 콘서트 2026 : 머무름 ENCORE",
+      "venue_ko": "티켓링크 라이브 아레나(핸드볼경기장)",
+      "venue_en": "Ticketlink Live Arena (Handball)",
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-13",
+      "show_times": "토 18시 / 일 17시",
+      "status": "upcoming",
+      "expected_capacity": 5003,
+      "ticket_url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5188",
+      "source": "KSPO&CO 공식 공연일정 API (a20301010100)",
+      "max_simultaneous_venues": 4
     },
     {
       "id": "kspo-5170",
@@ -73,36 +88,6 @@
       "status": "upcoming",
       "expected_capacity": 15000,
       "ticket_url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5170",
-      "source": "KSPO&CO 공식 공연일정 API (a20301010100)",
-      "max_simultaneous_venues": 3
-    },
-    {
-      "id": "kspo-5174",
-      "title_ko": "자우림 단독 콘서트 ［ MIDNIGHT EXPRESS 2026-2027 ］ - 서울",
-      "title_en": "자우림 단독 콘서트 ［ MIDNIGHT EXPRESS 2026-2027 ］ - 서울",
-      "venue_ko": "올림픽홀",
-      "venue_en": "Olympic Hall",
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-20",
-      "show_times": "2026년 12월 18일(금) 오후 8시 2026년 12월 19일(토) 오후 6시 2026년 12월 20일(일) 오후 5",
-      "status": "upcoming",
-      "expected_capacity": 3000,
-      "ticket_url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5174",
-      "source": "KSPO&CO 공식 공연일정 API (a20301010100)",
-      "max_simultaneous_venues": 4
-    },
-    {
-      "id": "kspo-5178",
-      "title_ko": "2026 DAY6 Special Concert ‘The Present’",
-      "title_en": "2026 DAY6 Special Concert ‘The Present’",
-      "venue_ko": "KSPO DOME",
-      "venue_en": "KSPO DOME",
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-20",
-      "show_times": "2026.12.18. FRI 7PM / 12.19 SAT 6PM / 12.20 SUN 5PM(KST)",
-      "status": "upcoming",
-      "expected_capacity": 15000,
-      "ticket_url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5178",
       "source": "KSPO&CO 공식 공연일정 API (a20301010100)",
       "max_simultaneous_venues": 4
     },
@@ -122,17 +107,32 @@
       "max_simultaneous_venues": 4
     },
     {
-      "id": "kspo-5173",
-      "title_ko": "2026 박진영 콘서트 〈WET〉",
-      "title_en": "2026 박진영 콘서트 〈WET〉",
+      "id": "kspo-5178",
+      "title_ko": "2026 DAY6 Special Concert ‘The Present’",
+      "title_en": "2026 DAY6 Special Concert ‘The Present’",
+      "venue_ko": "KSPO DOME",
+      "venue_en": "KSPO DOME",
+      "start_date": "2026-12-18",
+      "end_date": "2026-12-20",
+      "show_times": "2026.12.18. FRI 7PM / 12.19 SAT 6PM / 12.20 SUN 5PM(KST)",
+      "status": "upcoming",
+      "expected_capacity": 15000,
+      "ticket_url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5178",
+      "source": "KSPO&CO 공식 공연일정 API (a20301010100)",
+      "max_simultaneous_venues": 4
+    },
+    {
+      "id": "kspo-5174",
+      "title_ko": "자우림 단독 콘서트 ［ MIDNIGHT EXPRESS 2026-2027 ］ - 서울",
+      "title_en": "자우림 단독 콘서트 ［ MIDNIGHT EXPRESS 2026-2027 ］ - 서울",
       "venue_ko": "올림픽홀",
       "venue_en": "Olympic Hall",
-      "start_date": "2026-12-24",
-      "end_date": "2026-12-26",
-      "show_times": "12.24(목) 8PM 12.25(금) 5PM 12.26(토) 6PM",
+      "start_date": "2026-12-18",
+      "end_date": "2026-12-20",
+      "show_times": "2026년 12월 18일(금) 오후 8시 2026년 12월 19일(토) 오후 6시 2026년 12월 20일(일) 오후 5",
       "status": "upcoming",
       "expected_capacity": 3000,
-      "ticket_url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5173",
+      "ticket_url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5174",
       "source": "KSPO&CO 공식 공연일정 API (a20301010100)",
       "max_simultaneous_venues": 4
     },
@@ -148,6 +148,21 @@
       "status": "upcoming",
       "expected_capacity": 15000,
       "ticket_url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5179",
+      "source": "KSPO&CO 공식 공연일정 API (a20301010100)",
+      "max_simultaneous_venues": 4
+    },
+    {
+      "id": "kspo-5173",
+      "title_ko": "2026 박진영 콘서트 〈WET〉",
+      "title_en": "2026 박진영 콘서트 〈WET〉",
+      "venue_ko": "올림픽홀",
+      "venue_en": "Olympic Hall",
+      "start_date": "2026-12-24",
+      "end_date": "2026-12-26",
+      "show_times": "12.24(목) 8PM 12.25(금) 5PM 12.26(토) 6PM",
+      "status": "upcoming",
+      "expected_capacity": 3000,
+      "ticket_url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5173",
       "source": "KSPO&CO 공식 공연일정 API (a20301010100)",
       "max_simultaneous_venues": 4
     },
