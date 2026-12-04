@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T20:10:25+09:00",
+  "updated_at": "2026-12-04T17:43:43+09:00",
   "items": [
     {
       "id": "kspo-5136",
@@ -25,7 +25,7 @@
       "start_date": "2026-12-04",
       "end_date": "2026-12-06",
       "show_times": "2026년 12월 4일(금) 오후 7시 2026년 12월 5일(토) 오후 4시 2026년 12월 6일(일) 오후 4시",
-      "status": "upcoming",
+      "status": "live",
       "expected_capacity": 15000,
       "ticket_url": "https://ticket.yes24.com/Perf/59533&site_pid=cp511NPlay1",
       "source": "KSPO&CO 공식 공연일정 API (a20301010100)",
