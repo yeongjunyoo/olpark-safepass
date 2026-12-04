@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T17:43:43+09:00",
+  "updated_at": "2026-12-05T02:50:48+09:00",
   "items": [
     {
       "id": "kspo-5136",
@@ -40,7 +40,7 @@
       "start_date": "2026-12-05",
       "end_date": "2026-12-06",
       "show_times": "2026년 12월 5일(토) 오후 6시 2026년 12월 6일(일) 오후 5시",
-      "status": "upcoming",
+      "status": "live",
       "expected_capacity": 3000,
       "ticket_url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5171",
       "source": "KSPO&CO 공식 공연일정 API (a20301010100)",
