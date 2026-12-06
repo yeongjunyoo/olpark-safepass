@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T20:38:56+09:00",
+  "updated_at": "2026-12-07T07:19:02+09:00",
   "items": [
     {
       "id": "kspo-5136",
@@ -15,36 +15,6 @@
       "ticket_url": "https://tickets.interpark.com/goods/26007874",
       "source": "KSPO&CO 공식 공연일정 API (a20301010100)",
       "max_simultaneous_venues": 4
-    },
-    {
-      "id": "kspo-5161",
-      "title_ko": "[서울] 2026 이승철 40주년 콘서트 [THE VOICE: LEE SEUNG CHUL]",
-      "title_en": "[서울] 2026 이승철 40주년 콘서트 [THE VOICE: LEE SEUNG CHUL]",
-      "venue_ko": "KSPO DOME",
-      "venue_en": "KSPO DOME",
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-06",
-      "show_times": "2026년 12월 4일(금) 오후 7시 2026년 12월 5일(토) 오후 4시 2026년 12월 6일(일) 오후 4시",
-      "status": "live",
-      "expected_capacity": 15000,
-      "ticket_url": "https://ticket.yes24.com/Perf/59533&site_pid=cp511NPlay1",
-      "source": "KSPO&CO 공식 공연일정 API (a20301010100)",
-      "max_simultaneous_venues": 3
-    },
-    {
-      "id": "kspo-5171",
-      "title_ko": "2026 비 (RAIN) CONCERT [THE SMOKE]",
-      "title_en": "2026 비 (RAIN) CONCERT [THE SMOKE]",
-      "venue_ko": "올림픽홀",
-      "venue_en": "Olympic Hall",
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-06",
-      "show_times": "2026년 12월 5일(토) 오후 6시 2026년 12월 6일(일) 오후 5시",
-      "status": "live",
-      "expected_capacity": 3000,
-      "ticket_url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5171",
-      "source": "KSPO&CO 공식 공연일정 API (a20301010100)",
-      "max_simultaneous_venues": 3
     },
     {
       "id": "kspo-5172",
