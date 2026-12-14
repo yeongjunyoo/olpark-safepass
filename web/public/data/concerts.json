@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T18:02:07+09:00",
+  "updated_at": "2026-12-14T14:31:38+09:00",
   "items": [
     {
       "id": "kspo-5136",
@@ -13,51 +13,6 @@
       "status": "live",
       "expected_capacity": 1184,
       "ticket_url": "https://tickets.interpark.com/goods/26007874",
-      "source": "KSPO&CO 공식 공연일정 API (a20301010100)",
-      "max_simultaneous_venues": 4
-    },
-    {
-      "id": "kspo-5172",
-      "title_ko": "2026 박지현 팬콘서트 〈멤버쉽 시즌2：2026 박지현 어워즈〉",
-      "title_en": "2026 박지현 팬콘서트 〈멤버쉽 시즌2：2026 박지현 어워즈〉",
-      "venue_ko": "올림픽홀",
-      "venue_en": "Olympic Hall",
-      "start_date": "2026-12-11",
-      "end_date": "2026-12-13",
-      "show_times": "2026년 12월 11일(금) 오후 7시 2026년 12월 12일(토) 오후 5시 2026년 12월 13일(일) 오후 4시",
-      "status": "live",
-      "expected_capacity": 3000,
-      "ticket_url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5172",
-      "source": "KSPO&CO 공식 공연일정 API (a20301010100)",
-      "max_simultaneous_venues": 4
-    },
-    {
-      "id": "kspo-5188",
-      "title_ko": "최유리 콘서트 2026 : 머무름 ENCORE",
-      "title_en": "최유리 콘서트 2026 : 머무름 ENCORE",
-      "venue_ko": "티켓링크 라이브 아레나(핸드볼경기장)",
-      "venue_en": "Ticketlink Live Arena (Handball)",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-13",
-      "show_times": "토 18시 / 일 17시",
-      "status": "live",
-      "expected_capacity": 5003,
-      "ticket_url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5188",
-      "source": "KSPO&CO 공식 공연일정 API (a20301010100)",
-      "max_simultaneous_venues": 4
-    },
-    {
-      "id": "kspo-5170",
-      "title_ko": "2026 DAVICHI CONCERT 〈IN OUR SCENES〉",
-      "title_en": "2026 DAVICHI CONCERT 〈IN OUR SCENES〉",
-      "venue_ko": "KSPO DOME",
-      "venue_en": "KSPO DOME",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-13",
-      "show_times": "2026년 12월 12일(토) 6시 / 2026년 12월 13() 5시",
-      "status": "live",
-      "expected_capacity": 15000,
-      "ticket_url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5170",
       "source": "KSPO&CO 공식 공연일정 API (a20301010100)",
       "max_simultaneous_venues": 4
     },
