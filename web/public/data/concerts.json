@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T18:30:17+09:00",
+  "updated_at": "2026-12-18T04:38:08+09:00",
   "items": [
     {
       "id": "kspo-5136",
@@ -25,7 +25,7 @@
       "start_date": "2026-12-18",
       "end_date": "2026-12-20",
       "show_times": "2026년 12월 18일(금) 7:30PM(KST) 2026년 12월 19일(토) 6PM(KST) 2026년 12월 20일(일) 5PM(KST)",
-      "status": "upcoming",
+      "status": "live",
       "expected_capacity": 5003,
       "ticket_url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5186",
       "source": "KSPO&CO 공식 공연일정 API (a20301010100)",
@@ -40,7 +40,7 @@
       "start_date": "2026-12-18",
       "end_date": "2026-12-20",
       "show_times": "2026.12.18. FRI 7PM / 12.19 SAT 6PM / 12.20 SUN 5PM(KST)",
-      "status": "upcoming",
+      "status": "live",
       "expected_capacity": 15000,
       "ticket_url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5178",
       "source": "KSPO&CO 공식 공연일정 API (a20301010100)",
@@ -55,7 +55,7 @@
       "start_date": "2026-12-18",
       "end_date": "2026-12-20",
       "show_times": "2026년 12월 18일(금) 오후 8시 2026년 12월 19일(토) 오후 6시 2026년 12월 20일(일) 오후 5",
-      "status": "upcoming",
+      "status": "live",
       "expected_capacity": 3000,
       "ticket_url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5174",
       "source": "KSPO&CO 공식 공연일정 API (a20301010100)",
