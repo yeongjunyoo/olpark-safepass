@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T18:11:39+09:00",
+  "updated_at": "2026-12-21T04:11:17+09:00",
   "items": [
     {
       "id": "kspo-5136",
@@ -13,51 +13,6 @@
       "status": "live",
       "expected_capacity": 1184,
       "ticket_url": "https://tickets.interpark.com/goods/26007874",
-      "source": "KSPO&CO 공식 공연일정 API (a20301010100)",
-      "max_simultaneous_venues": 4
-    },
-    {
-      "id": "kspo-5186",
-      "title_ko": "2026 XIA Musical Concert with Orchestra Vol.9",
-      "title_en": "2026 XIA Musical Concert with Orchestra Vol.9",
-      "venue_ko": "티켓링크 라이브 아레나(핸드볼경기장)",
-      "venue_en": "Ticketlink Live Arena (Handball)",
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-20",
-      "show_times": "2026년 12월 18일(금) 7:30PM(KST) 2026년 12월 19일(토) 6PM(KST) 2026년 12월 20일(일) 5PM(KST)",
-      "status": "live",
-      "expected_capacity": 5003,
-      "ticket_url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5186",
-      "source": "KSPO&CO 공식 공연일정 API (a20301010100)",
-      "max_simultaneous_venues": 4
-    },
-    {
-      "id": "kspo-5178",
-      "title_ko": "2026 DAY6 Special Concert ‘The Present’",
-      "title_en": "2026 DAY6 Special Concert ‘The Present’",
-      "venue_ko": "KSPO DOME",
-      "venue_en": "KSPO DOME",
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-20",
-      "show_times": "2026.12.18. FRI 7PM / 12.19 SAT 6PM / 12.20 SUN 5PM(KST)",
-      "status": "live",
-      "expected_capacity": 15000,
-      "ticket_url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5178",
-      "source": "KSPO&CO 공식 공연일정 API (a20301010100)",
-      "max_simultaneous_venues": 4
-    },
-    {
-      "id": "kspo-5174",
-      "title_ko": "자우림 단독 콘서트 ［ MIDNIGHT EXPRESS 2026-2027 ］ - 서울",
-      "title_en": "자우림 단독 콘서트 ［ MIDNIGHT EXPRESS 2026-2027 ］ - 서울",
-      "venue_ko": "올림픽홀",
-      "venue_en": "Olympic Hall",
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-20",
-      "show_times": "2026년 12월 18일(금) 오후 8시 2026년 12월 19일(토) 오후 6시 2026년 12월 20일(일) 오후 5",
-      "status": "live",
-      "expected_capacity": 3000,
-      "ticket_url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5174",
       "source": "KSPO&CO 공식 공연일정 API (a20301010100)",
       "max_simultaneous_venues": 4
     },
