@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T18:45:15+09:00",
+  "updated_at": "2026-12-24T05:31:17+09:00",
   "items": [
     {
       "id": "kspo-5136",
@@ -25,7 +25,7 @@
       "start_date": "2026-12-24",
       "end_date": "2026-12-27",
       "show_times": "목 오후 7시 30분 / 금 오후 6시 / 토 오후 5시 / 일 오후 4시",
-      "status": "upcoming",
+      "status": "live",
       "expected_capacity": 15000,
       "ticket_url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5179",
       "source": "KSPO&CO 공식 공연일정 API (a20301010100)",
@@ -40,7 +40,7 @@
       "start_date": "2026-12-24",
       "end_date": "2026-12-26",
       "show_times": "12.24(목) 8PM 12.25(금) 5PM 12.26(토) 6PM",
-      "status": "upcoming",
+      "status": "live",
       "expected_capacity": 3000,
       "ticket_url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5173",
       "source": "KSPO&CO 공식 공연일정 API (a20301010100)",
