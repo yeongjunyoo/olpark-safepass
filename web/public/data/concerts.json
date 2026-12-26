@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T18:38:18+09:00",
+  "updated_at": "2026-12-27T04:20:22+09:00",
   "items": [
     {
       "id": "kspo-5136",
@@ -14,7 +14,7 @@
       "expected_capacity": 1184,
       "ticket_url": "https://tickets.interpark.com/goods/26007874",
       "source": "KSPO&CO 공식 공연일정 API (a20301010100)",
-      "max_simultaneous_venues": 4
+      "max_simultaneous_venues": 3
     },
     {
       "id": "kspo-5179",
@@ -29,22 +29,7 @@
       "expected_capacity": 15000,
       "ticket_url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5179",
       "source": "KSPO&CO 공식 공연일정 API (a20301010100)",
-      "max_simultaneous_venues": 4
-    },
-    {
-      "id": "kspo-5173",
-      "title_ko": "2026 박진영 콘서트 〈WET〉",
-      "title_en": "2026 박진영 콘서트 〈WET〉",
-      "venue_ko": "올림픽홀",
-      "venue_en": "Olympic Hall",
-      "start_date": "2026-12-24",
-      "end_date": "2026-12-26",
-      "show_times": "12.24(목) 8PM 12.25(금) 5PM 12.26(토) 6PM",
-      "status": "live",
-      "expected_capacity": 3000,
-      "ticket_url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5173",
-      "source": "KSPO&CO 공식 공연일정 API (a20301010100)",
-      "max_simultaneous_venues": 4
+      "max_simultaneous_venues": 3
     },
     {
       "id": "kspo-5182",
@@ -59,7 +44,7 @@
       "expected_capacity": 5003,
       "ticket_url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5182",
       "source": "KSPO&CO 공식 공연일정 API (a20301010100)",
-      "max_simultaneous_venues": 4
+      "max_simultaneous_venues": 3
     },
     {
       "id": "kspo-5177",
