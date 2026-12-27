@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T18:59:21+09:00",
+  "updated_at": "2026-12-28T04:32:03+09:00",
   "items": [
     {
       "id": "kspo-5136",
@@ -13,36 +13,6 @@
       "status": "live",
       "expected_capacity": 1184,
       "ticket_url": "https://tickets.interpark.com/goods/26007874",
-      "source": "KSPO&CO 공식 공연일정 API (a20301010100)",
-      "max_simultaneous_venues": 3
-    },
-    {
-      "id": "kspo-5179",
-      "title_ko": "2026 THE BOYZ CONCERT : ZENERATION III",
-      "title_en": "2026 THE BOYZ CONCERT : ZENERATION III",
-      "venue_ko": "KSPO DOME",
-      "venue_en": "KSPO DOME",
-      "start_date": "2026-12-24",
-      "end_date": "2026-12-27",
-      "show_times": "목 오후 7시 30분 / 금 오후 6시 / 토 오후 5시 / 일 오후 4시",
-      "status": "live",
-      "expected_capacity": 15000,
-      "ticket_url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5179",
-      "source": "KSPO&CO 공식 공연일정 API (a20301010100)",
-      "max_simultaneous_venues": 3
-    },
-    {
-      "id": "kspo-5182",
-      "title_ko": "2026 CRUSH CONCERT [CRUSH H♥UR]",
-      "title_en": "2026 CRUSH CONCERT [CRUSH H♥UR]",
-      "venue_ko": "티켓링크 라이브 아레나(핸드볼경기장)",
-      "venue_en": "Ticketlink Live Arena (Handball)",
-      "start_date": "2026-12-25",
-      "end_date": "2026-12-27",
-      "show_times": "금 18시 30분 / 토 18시 / 일 17시",
-      "status": "live",
-      "expected_capacity": 5003,
-      "ticket_url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5182",
       "source": "KSPO&CO 공식 공연일정 API (a20301010100)",
       "max_simultaneous_venues": 3
     },
