@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T19:30:11+09:00",
+  "updated_at": "2026-12-31T06:10:22+09:00",
   "items": [
     {
       "id": "kspo-5136",
@@ -25,7 +25,7 @@
       "start_date": "2026-12-31",
       "end_date": "2027-01-03",
       "show_times": "2026년 12월 31일(목) 9:00:00PM(KST) 2027년 1월 1일(금) 07:00:00PM(KST) 2027년 1월 2일(토) 06:00:00PM(KST) 2027년 1월 3일(일)06:00:00PM(KST)",
-      "status": "upcoming",
+      "status": "live",
       "expected_capacity": 15000,
       "ticket_url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5177",
       "source": "KSPO&CO 공식 공연일정 API (a20301010100)",
