@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T19:51:59+09:00",
+  "updated_at": "2027-01-02T06:38:59+09:00",
   "items": [
     {
       "id": "kspo-5136",
@@ -40,7 +40,7 @@
       "start_date": "2027-01-02",
       "end_date": "2027-07-03",
       "show_times": "주말 및 공휴일 14시",
-      "status": "upcoming",
+      "status": "live",
       "expected_capacity": 240,
       "ticket_url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5185",
       "source": "KSPO&CO 공식 공연일정 API (a20301010100)",
